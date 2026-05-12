@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SourceFile>C:/Users/Ig101/Documents/TGTPI revelation/The game that plays itself cells/Latron Ars/Latron Ars/Content/shaders/alpha.fx</SourceFile>
+  <SourceTime>2017-02-04T17:52:01.7415737+03:00</SourceTime>
+  <DestFile>C:/Users/Ig101/Documents/TGTPI revelation/The game that plays itself cells/Latron Ars/Latron Ars/Content/bin/Windows/shaders/alpha.xnb</DestFile>
+  <DestTime>2017-04-05T17:44:28.9792499+03:00</DestTime>
+  <Importer>EffectImporter</Importer>
+  <ImporterTime>2016-03-30T09:36:08+03:00</ImporterTime>
+  <Processor>EffectProcessor</Processor>
+  <ProcessorTime>2016-03-30T09:36:08+03:00</ProcessorTime>
+  <Parameters>
+    <Key>DebugMode</Key>
+    <Value>Auto</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

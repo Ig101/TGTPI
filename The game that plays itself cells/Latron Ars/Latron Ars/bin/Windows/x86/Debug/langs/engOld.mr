@@ -1,0 +1,77 @@
+start_game@Start game
+options@Options
+profile@Profile
+exit_game@Exit
+back@Back
+campaighn@Campaighn
+custom@Custom game
+custom_settings@Custom game
+difficulty@Difficulty
+size@Size
+medium@medium
+hard@hard
+impossible@impossible
+easy@easy
+sole@single
+fast@small
+longest@large
+accept@Accept
+important_mission0@The large enemy army is on our bounds. You should defeat it to defend our lands.
+important_mission1@The scouts found another enemy base. You should defeat the enemy army to conquire it.
+important_mission2@The capital is under attack. You should rule your army to defend it.
+important_mission3@Kill them all for the glory of our gods! Purify this lands from the scourge!
+impossible_balanced_enemy_brief@Your opponent has the greatest balanced army, so you need all your warlord's talents.
+impossible_archer_enemy_brief@Your opponent has the greatest army and prefers to use shooting squads on the battlefield.
+impossible_mage_enemy_brief@Your opponent has the greatest army, but trusts in pure magic more than in cold steel.
+impossible_warrior_enemy_brief@Your opponent has the greatest army and prefers to use melee squads on the battlefield.
+impossible_not_archer_enemy_brief@Your opponent has the greatest army without many shooting squads in it.
+impossible_not_mage_enemy_brief@Your opponent has the greatest army without any trust in magic.
+impossible_not_warrior_enemy_brief@Your opponent has the greatest army and prefers to use mostly range squads. 
+hard_balanced_enemy_brief@Your opponent has the large balanced army, so you need all your warlord's talents.
+hard_archer_enemy_brief@Your opponent has the large army and prefers to use shooting squads on the battlefield.
+hard_mage_enemy_brief@Your opponent has the large army, but trusts in pure magic more than in cold steel.
+hard_warrior_enemy_brief@Your opponent has the large army and prefers to use melee squads on the battlefield.
+hard_not_archer_enemy_brief@Your opponent has the large army without many shooting squads in it.
+hard_not_mage_enemy_brief@Your opponent has the large army without any trust in magic.
+hard_not_warrior_enemy_brief@Your opponent has the large army and prefers to use mostly range squads. 
+medium_balanced_enemy_brief@Your opponent has the balanced army, so you need all your warlord's talents.
+medium_archer_enemy_brief@Your opponent prefers to use shooting squads on the battlefield.
+medium_mage_enemy_brief@Your opponent trusts in pure magic more than in cold steel.
+medium_warrior_enemy_brief@Your opponent prefers to use melee squads on the battlefield.
+medium_not_archer_enemy_brief@Your opponent has the army without many shooting squads in it.
+medium_not_mage_enemy_brief@Your opponent doesn't like magic using on the battlefield.
+medium_not_warrior_enemy_brief@Your opponent prefers to use mostly range squads. 
+easy_balanced_enemy_brief@Your opponent has the small balanced army that use all types of units equally.
+easy_archer_enemy_brief@Your opponent has the small army and prefers to use shooting squads on the battlefield.
+easy_mage_enemy_brief@Your opponent has the small army, but trusts in pure magic more than in cold steel.
+easy_warrior_enemy_brief@Your opponent has the small army and prefers to use melee squads on the battlefield.
+easy_not_archer_enemy_brief@Your opponent has the small army without many shooting squads in it.
+easy_not_mage_enemy_brief@Your opponent has the small army without any trust in magic.
+easy_not_warrior_enemy_brief@Your opponent has the small army and prefers to use mostly range squads. 
+abort@Abort
+start@Set out
+ok@OK
+cancel@Cancel
+abort_check@Do you really want to abort your mission?
+exploration_mission@Scouting
+exploration_mission_description@There will be an encounter with the small enemy army. It will weaken the enemy forces in the future.
+attack_mission@Skirmish
+attack_mission_description@One of the encounters before the final battle.
+final_mission@Final battle
+final_mission_description@The last battle in this mission. You need to defeat the remained enemy forces to win.
+grass@Grass
+grass_description@Common lands do nothing for any units.
+ruins@Ruins
+ruins_description@The might of the dark power in this lands enfeebles strength of any physical range weapons. It increases the number of melee squads in your army. 
+forest@Forest
+forest_description@The crowns of trees can conceal units from the enemy's eye. It increases the number of shooting squads in your army.
+magic@Magic
+magic_description@Old crystals is the greatest channel for magic powers that enhance might of the spells. It increases the number of mages in your army.
+shallow@Shallow
+shallow_description@Water hinders movement of units. Also, you cannot summon any reserves here.
+continue@Continue
+concede@Surrender
+missions_completed_count@Missions completed:
+defeat@DEFEAT
+victory@VICTORY
+eng@English

@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\MonoGame\v3.0\MonoGame.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\MonoGame\v3.0\MonoGame.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9A0ECD06-4EB7-486E-9DC7-43FC023D9580}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TGTPI</RootNamespace>
+    <AssemblyName>TGTPI</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MonoGamePlatform>Windows</MonoGamePlatform>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\$(MonoGamePlatform)\$(Platform)\$(Configuration)\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;WINDOWS</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\$(MonoGamePlatform)\$(Platform)\$(Configuration)\</OutputPath>
+    <DefineConstants>TRACE;WINDOWS</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>
+    </ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Campaighn\Mission.cs" />
+    <Compile Include="Campaighn\MissionSet.cs" />
+    <Compile Include="Campaighn\Profile.cs" />
+    <Compile Include="Missions\Act1.cs" />
+    <Compile Include="Missions\SceneMethods.cs" />
+    <Compile Include="Engine\TextOnScene.cs" />
+    <Compile Include="Graphen\VertexPattern.cs" />
+    <Compile Include="Graphen\ParticleSystem.cs" />
+    <Compile Include="Graphen\Sprite.cs" />
+    <Compile Include="MainGame\Elems\SlideElement.cs" />
+    <Compile Include="MainGame\Elems\ButtonElement.cs" />
+    <Compile Include="MainGame\Elems\CheckBoxElement.cs" />
+    <Compile Include="MainGame\Elems\CollectionElement.cs" />
+    <Compile Include="MainGame\Elems\DrawTileElement.cs" />
+    <Compile Include="MainGame\Elems\GameElement.cs" />
+    <Compile Include="MainGame\Elems\LabelElement.cs" />
+    <Compile Include="MainGame\Elems\ListElement.cs" />
+    <Compile Include="MainGame\Elems\ContextMenuElement.cs" />
+    <Compile Include="MainGame\Elems\MissionInfoElement.cs" />
+    <Compile Include="MainGame\Elems\ObserverElement.cs" />
+    <Compile Include="MainGame\Elems\GameButtonElement.cs" />
+    <Compile Include="MainGame\Elems\SpriteButtonElement.cs" />
+    <Compile Include="MainGame\Elems\BorderElement.cs" />
+    <Compile Include="MainGame\Elems\LoadingWheelElement.cs" />
+    <Compile Include="MainGame\Elems\SpriteElement.cs" />
+    <Compile Include="MainGame\HudElement.cs" />
+    <Compile Include="MainGame\MenuActions.cs" />
+    <Compile Include="MainGame\Mode.cs" />
+    <Compile Include="MainGame\OuterSprite.cs" />
+    <Compile Include="Misc\Player.cs" />
+    <Compile Include="Engine\Actor.cs" />
+    <Compile Include="Engine\GameObject.cs" />
+    <Compile Include="Engine\Missle.cs" />
+    <Compile Include="Engine\Scene.cs" />
+    <Compile Include="Engine\SpecEffect.cs" />
+    <Compile Include="Engine\Tile.cs" />
+    <Compile Include="EventHandlers.cs" />
+    <Compile Include="MainGame\Game1.cs" />
+    <Compile Include="MainGame\Game1LoadContent.cs" />
+    <Compile Include="Magic.cs" />
+    <Compile Include="Misc\AIClass.cs" />
+    <Compile Include="Misc\Misc.cs" />
+    <Compile Include="Misc\Skill.cs" />
+    <Compile Include="Misc\TileObjects.cs" />
+    <Compile Include="Misc\Warlord.cs" />
+    <Compile Include="Misc\WarlordsThinkingQueue.cs" />
+    <Compile Include="Missions\Tutorial.cs" />
+    <Compile Include="PathFinding.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PeriodicTimer.cs" />
+    <Compile Include="Timer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="MonoGame.Framework">
+      <HintPath>$(MonoGameInstallDirectory)\MonoGame\v3.0\Assemblies\Windows\MonoGame.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <MonoGameContentReference Include="Content\Content.mgcb" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath)\MonoGame\v3.0\MonoGame.Content.Builder.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

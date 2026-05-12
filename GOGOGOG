@@ -1,0 +1,16 @@
+import bpy
+import bge
+
+def HUITAEBANAYA():
+    scene = bpy.context.scene
+    for obj in scene.objects:
+        scene.camera= obj
+        if obj.name == "camLeft":
+            scene.render.filepath = 'C:/Users/Ig101/Documents/Textures/TGTPI/Knight/noColor/knight-02-'
+            bpy.ops.render.render(animation = True)
+           
+    return
+
+
+HUITAEBANAYA()
+
